@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-04T12:03:00.807125+01:00",
+  "updated_at": "2026-12-04T14:52:33.107614+01:00",
   "workers": 2,
-  "elapsed_seconds": 202.62,
-  "sum_restaurant_seconds": 401.77,
+  "elapsed_seconds": 201.18,
+  "sum_restaurant_seconds": 400.96,
   "restaurants": [
     {
       "name": "Fantasia",
-      "seconds": 64.87,
+      "seconds": 64.12,
       "outcome": "ok"
     },
     {
       "name": "Cibària",
-      "seconds": 63.74,
+      "seconds": 63.4,
       "outcome": "ok"
     },
     {
       "name": "Impastamò",
-      "seconds": 72.55,
+      "seconds": 73.91,
       "outcome": "ok"
     },
     {
       "name": "Le delizie di Michela",
-      "seconds": 111.26,
+      "seconds": 110.99,
       "outcome": "ok"
     },
     {
@@ -31,17 +31,17 @@
     },
     {
       "name": "Santoro (Castellana)",
-      "seconds": 62.86,
+      "seconds": 62.48,
       "outcome": "ok"
     },
     {
       "name": "Pane & Co",
-      "seconds": 4.3,
+      "seconds": 5.05,
       "outcome": "ok"
     },
     {
       "name": "Bollenti piatti",
-      "seconds": 22.19,
+      "seconds": 21.01,
       "outcome": "ok"
     }
   ]
