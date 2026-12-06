@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:20:08",
+  "updated_at": "2026-12-06T11:06:36",
   "pages": [
     {
       "name": "Fantasia",
@@ -20,9 +20,9 @@
     {
       "name": "Impastamò",
       "image": "Impastamo.jpg",
-      "text": "1",
-      "published_at": "05/12/2026 07:18 circa",
-      "published_at_raw": "5h, 5 hours ago Saturday, December 5, 2026 at 6:00 AM 5h ·",
+      "text": "5h, 5 hours ago\nSunday, December 6, 2026 at 6:00 AM\n5h\n·",
+      "published_at": "06/12/2026 07:04 circa",
+      "published_at_raw": "5h, 5 hours ago Sunday, December 6, 2026 at 6:00 AM 5h ·",
       "error": null
     },
     {
@@ -44,25 +44,25 @@
     {
       "name": "Santoro (Castellana)",
       "image": "Santoro__Castellana.jpg",
-      "text": "menù del giorno 5 Dicembre",
-      "published_at": "05/12/2026 09:19 circa",
-      "published_at_raw": "05/12/2026",
+      "text": "menù del giorno 6 Dicembre",
+      "published_at": "06/12/2026 09:05 circa",
+      "published_at_raw": "06/12/2026",
       "error": null
     },
     {
       "name": "Pane & Co",
       "image": "Pane___Co.jpg",
-      "text": "Menu 5 Dicembre\n\nPRIMI PIATTI DEL GIORNO\n- Risotto con zucca e stracciatella - €7.50\n- Fricielli colorati con salsiccia a punta di coltello e pomodorini - €8.50\n- Orecchiette e cime di rapa con pane profumato, acciughe e aglio - €8.50\n- Cavatelli al grano arso con cernia e crema di patate - €8.50\n  In bianco\n- Zuppa di legumi misti - €6.00\n  Lenticchie, fagioli e ceci. Con o senza pasta.\n\nSECONDI PIATTI DEL GIORNO\n- Bocconcini di pollo con piselli - €7.50\n- Filetto di merluzzo gratinato con zucchina - €8.50\n  Con pan grattato e formaggio.",
-      "published_at": "05/12/2026",
-      "published_at_raw": "5 Dicembre",
+      "text": "Menu 6 Dicembre\n\nPRIMI PIATTI DEL GIORNO\n- Risotto con zucca e stracciatella - €7.50\n- Fricielli colorati con salsiccia a punta di coltello e pomodorini - €8.50\n- Orecchiette e cime di rapa con pane profumato, acciughe e aglio - €8.50\n- Cavatelli al grano arso con cernia e crema di patate - €8.50\n  In bianco\n- Zuppa di legumi misti - €6.00\n  Lenticchie, fagioli e ceci. Con o senza pasta.\n\nSECONDI PIATTI DEL GIORNO\n- Bocconcini di pollo con piselli - €7.50\n- Filetto di merluzzo gratinato con zucchina - €8.50\n  Con pan grattato e formaggio.",
+      "published_at": "06/12/2026",
+      "published_at_raw": "6 Dicembre",
       "error": null
     },
     {
       "name": "Bollenti piatti",
       "image": "Bollenti_piatti.jpg",
-      "text": "2h, 2 hours ago\nSaturday, December 5, 2026 at 8:46 AM\nPRIMI PIATTI\n●TIMBALLO DI CICORIA CON SPECK E MOZZARELLA 5,0\n●LASAGNA AL FORNO 5,0\n●LASAGNETTA AL SUGO DI PORCINI PROSCIUTTO COTTO E MOZZARELLA 5,5\n●SPAGHETTI AGLI SCAMPI 6,0\n●SPAGHETTI CON CREMA DI ZUCCHINE E VONGOLE 6,0\n●TORTELLINI AI FUNGHI IN SALSA BOSCAIOLA CON GUANCIALE CROCCANTE 5,5\nSECONDI PIATTI\n●COTOLETTE DI POLLO\n●ARROSTO DI CAPOCOLLO AL VINO ROSSO E FUNGHI CARDONCELLI\n●FAGOTTO DI CARNE FARCITO CON SPINACI CON PISELLI\n●POLPETTE DI PANE AL SUGO\n●CARCIOFI AL FORNO CON PATATE\n●PARMIGIANA\n●TRANCIO DI CERNIA GRATINATO CON JULIENNE DI PATATE",
-      "published_at": "05/12/2026 10:20 circa",
-      "published_at_raw": "2h, 2 hours ago Saturday, December 5, 2026 at 8:46 AM 2h ·",
+      "text": "1d, a day ago\nSaturday, December 5, 2026 at 8:46 AM\nPRIMI PIATTI\n●TIMBALLO DI CICORIA CON SPECK E MOZZARELLA 5,0\n●LASAGNA AL FORNO 5,0\n●LASAGNETTA AL SUGO DI PORCINI PROSCIUTTO COTTO E MOZZARELLA 5,5\n●SPAGHETTI AGLI SCAMPI 6,0\n●SPAGHETTI CON CREMA DI ZUCCHINE E VONGOLE 6,0\n●TORTELLINI AI FUNGHI IN SALSA BOSCAIOLA CON GUANCIALE CROCCANTE 5,5\nSECONDI PIATTI\n●COTOLETTE DI POLLO\n●ARROSTO DI CAPOCOLLO AL VINO ROSSO E FUNGHI CARDONCELLI\n●FAGOTTO DI CARNE FARCITO CON SPINACI CON PISELLI\n●POLPETTE DI PANE AL SUGO\n●CARCIOFI AL FORNO CON PATATE\n●PARMIGIANA\n●TRANCIO DI CERNIA GRATINATO CON JULIENNE DI PATATE",
+      "published_at": "05/12/2026 circa",
+      "published_at_raw": "1d, a day ago Saturday, December 5, 2026 at 8:46 AM 1d ·",
       "error": null
     }
   ]
